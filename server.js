@@ -17,6 +17,8 @@ connectDB();
 
 // Product routes
 app.use("/api/products", require("./routes/productRoutes"));
+app.use("/api/cart", require("./routes/cartRoutes"));
+app.use("/api/orders", require("./routes/orderRoutes"));
 
 app.get("/", (req, res) => {
     res.send("E-Commerce API is Running");
